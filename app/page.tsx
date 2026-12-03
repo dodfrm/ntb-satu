@@ -369,7 +369,7 @@ export default function Home() {
           <div className="text-center space-y-4">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#142b22]/5 border border-[#142b22]/15 text-[#142b22] text-xs font-semibold tracking-wider uppercase">
               <Sparkles className="w-3.5 h-3.5" />
-              <span>Karya Inovasi PAPISTIS · Dies Natalis ke-68</span>
+              <span>Karya Inovasi Putra Daerah Rinjani · Dies Natalis ke-68</span>
             </div>
             <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight text-[#18251e]">
               1 BUMI GORA
@@ -691,7 +691,7 @@ export default function Home() {
           { icon: "youtube", href: "https://youtube.com" },
           { icon: "x", href: "https://x.com" },
         ]}
-        copyright="© 2026 1 BUMI GORA. Karya inovasi PAPISTIS, Dies Natalis ke-68 Politeknik Statistika STIS."
+        copyright="© 2026 1 BUMI GORA. Karya inovasi Putra Daerah RInjani, Dies Natalis ke-68 Politeknik Statistika STIS."
       />
     </div>
   );
